@@ -1,7 +1,7 @@
-Pipe 1 TR1 14 700 1 0
-Pipe 2 tr2 16 500 1 0
-Pipe 3 tr3 17 1000 0 0
-Pepe 1 cs1 15 13 cl 0
-Pepe 2 cs2 15 10 clas 0
-Pepe 3 cs 3 16 13 classss 0
-Pepe 4 cs 4 18 15 cls 0
+Pipe 1 t1 14 500 1 0
+Pipe 2 t2 17 700 0 0
+Pipe 3 t3 17 1000 0 0
+Pepe 1 cs1 18 13 cl 0
+Pepe 2 cs2 15 10 cl 0
+Pepe 3 cs3 21 10 1 0
+Pepe 4 cs4 7 5 cl 0

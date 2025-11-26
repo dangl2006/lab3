@@ -126,6 +126,7 @@
     <ClCompile Include="kop_lab2.cpp" />
     <ClCompile Include="logger.cpp" />
     <ClCompile Include="menu.cpp" />
+    <ClCompile Include="NetworkManager.cpp" />
     <ClCompile Include="pepe.cpp" />
     <ClCompile Include="pipe.cpp" />
   </ItemGroup>
@@ -133,6 +134,7 @@
     <ClInclude Include="connection.h" />
     <ClInclude Include="logger.h" />
     <ClInclude Include="menu.h" />
+    <ClInclude Include="NetworkManager.h" />
     <ClInclude Include="pepe.h" />
     <ClInclude Include="pipe.h" />
     <ClInclude Include="utils.h" />

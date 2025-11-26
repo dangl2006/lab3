@@ -4,6 +4,7 @@
 #include "Logger.h"
 #include "Connection.h"
 #include <unordered_map>
+#include "NetworkManager.h"
 #include <set>
 
 class Menu {
@@ -14,8 +15,10 @@ private:
     int nextPipeId = 1;
     int nextPepeId = 1;
     Logger logger;
+    NetworkManager networkManager;
 
 public:
+    Menu();
     void run();
     void showMainMenu();
     void addPipe();
@@ -29,10 +32,4 @@ public:
     void loadFromFile();
     void searchAndEditPipes();
     void searchAndEditPepes();
-
-    void connectPipeToPepes();
-    void disconnectPipe();
-    void showConnections();
-    bool isConnectionExists(int pipeId, int startPepeId, int endPepeId);
-    void topologicalSort();
 };
